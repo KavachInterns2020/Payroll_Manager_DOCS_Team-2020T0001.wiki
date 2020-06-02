@@ -44,4 +44,5 @@ Payroll Manager is the web application where all the records/information related
 *	**Feedback and rating**.
 *	**Logout**.
 
-## References
+## References -
+https://www.greythr.com/payroll-software
