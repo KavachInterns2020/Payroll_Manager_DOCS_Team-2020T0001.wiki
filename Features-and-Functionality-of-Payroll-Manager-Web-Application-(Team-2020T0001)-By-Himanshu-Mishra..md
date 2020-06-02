@@ -15,11 +15,11 @@ Payroll Manager is the web application where all the records/information related
 ## Functions of Admin:
 *	Login.
 *	Dashboard-
- *	Employment Growth Statistics: It is a line chart which shows the number of employees in each year/month of each department.
- *	Salary Statistics by Unit: It is a chart which shows the salary of each department on the basis of months.
- *	Employee Structure: It is a chart which shows the ratio of the number of male and female employees in the company/organization.
- *	Employees Status: It is a chart that shows the number of active, inactive, new and old employees of the particular day.
- *	Employee Satisfaction: It is a chart which shows the overall rating of employees of previous and current month.
+* *	Employment Growth Statistics: It is a line chart which shows the number of employees in each year/month of each department.
+* *	Salary Statistics by Unit: It is a chart which shows the salary of each department on the basis of months.
+* *	Employee Structure: It is a chart which shows the ratio of the number of male and female employees in the company/organization.
+* *	Employees Status: It is a chart that shows the number of active, inactive, new and old employees of the particular day.
+* *	Employee Satisfaction: It is a chart which shows the overall rating of employees of previous and current month.
 *	Holidays- There is the list of holidays of the current year.
 *	Events/ Calendar- There is the calendar of the month and which contains information about event of the particular day.
 *	Employees-
