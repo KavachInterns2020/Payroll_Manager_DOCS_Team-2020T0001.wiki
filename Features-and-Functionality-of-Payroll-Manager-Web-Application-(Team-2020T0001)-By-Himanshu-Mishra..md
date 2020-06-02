@@ -36,7 +36,7 @@ Payroll Manager is the web application where all the records/information related
 *	**Logout**.
 
 ## Functions of Employees:
-*	Login
+*	**Login**
 *	**Home**: Here, is the information about employee, salary of the month and salary status of the current month.
 *	**Pay slip**: Can view pay slips of selective month. By default, show pay slip of current month.
 *	**Leaves**: It will show number of leaves taken by employee, remaining leaves and option to apply for leave.
