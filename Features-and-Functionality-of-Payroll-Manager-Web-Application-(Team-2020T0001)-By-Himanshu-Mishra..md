@@ -9,8 +9,8 @@ Payroll Manager is the web application where all the records/information related
 *	It will contain holidays and events information also.
 *	It will also have a dashboard for admin which shows information about salary-statistics, employee structure, active, inactive, new and old employees, graph of rating of employees.
 ## Types of User:
-1.	Employee: Employee is the user that can view and update its personal details. It can able to check its salary, pay slip and able to apply for leave.
-2.	Admin: Admin is the user that manage all the records of the employees. It can add, remove and also update details of the employees.
+1.	**Employee**: Employee is the user that can view and update its personal details. It can able to check its salary, pay slip and able to apply for leave.
+2.	**Admin**: Admin is the user that manage all the records of the employees. It can add, remove and also update details of the employees.
 
 ## Functions of Admin:
 *	Login.
