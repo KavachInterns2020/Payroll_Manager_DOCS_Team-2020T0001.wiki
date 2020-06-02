@@ -23,15 +23,15 @@ Payroll Manager is the web application where all the records/information related
 *	Holidays- There is the list of holidays of the current year.
 *	Events/ Calendar- There is the calendar of the month and which contains information about event of the particular day.
 *	Employees-
-* * 	All Employees: There is the list of all employees and their information, search option, add employee option, delete employee option and edit details of employee. This will show number of total employees, new employees, male and female employees.
-* * 	Leave Requests: There is the list of all employees who raised request for leave and there is an option to approve or cancel.
-* * 	Department: There is the list of departments of the company/organization and related information (such as number of employees at particular department and head of the department). Options to add, remove, search and update department.
-* * 	Designations: There is the list of all the designations of the employees with their particular department and related information (such as number of employees at particular designation). Options to add, remove, search and update department.
-* * 	Attendance: Attendance of each employee for each day will be shown there. Here, admin can search employee, select month, and year. We can also plot line chart on the basis of attendance of department.
-* * 	Time Sheet: Here, we will show daily punch-in and punch-out time of the employees. It shows the punctuality of the particular employee.
-* * 	Overtime: Here, is the list of all employees who did overtime with their number of hours of overtime. Also show number of total employees who did overtime, pending requests for overtime, rejected requests for overtime, number of overtime hours of this month, approve and cancel request of overtime on daily basis for the next day.
-* * 	Contact: Here, is the contact information of the employees.
-* * 	Payroll: here is the list of all employees with their employee id, email address, Gross salary, Net salary, salary status, role, join date, pay-slip information. Also show how much amount is taken by each departments. When admin, click on pay-slip button this will display the pay slip id, date, employee information, deductions and addition in the salary of particular employee.
+* *	All Employees: There is the list of all employees and their information, search option, add employee option, delete employee option and edit details of employee. This will show number of total employees, new employees, male and female employees.
+* *	Leave Requests: There is the list of all employees who raised request for leave and there is an option to approve or cancel.
+* *	Department: There is the list of departments of the company/organization and related information (such as number of employees at particular department and head of the department). Options to add, remove, search and update department.
+* *	Designations: There is the list of all the designations of the employees with their particular department and related information (such as number of employees at particular designation). Options to add, remove, search and update department.
+* *	Attendance: Attendance of each employee for each day will be shown there. Here, admin can search employee, select month, and year. We can also plot line chart on the basis of attendance of department.
+* *	Time Sheet: Here, we will show daily punch-in and punch-out time of the employees. It shows the punctuality of the particular employee.
+* *	Overtime: Here, is the list of all employees who did overtime with their number of hours of overtime. Also show number of total employees who did overtime, pending requests for overtime, rejected requests for overtime, number of overtime hours of this month, approve and cancel request of overtime on daily basis for the next day.
+* *	Contact: Here, is the contact information of the employees.
+* *	Payroll: here is the list of all employees with their employee id, email address, Gross salary, Net salary, salary status, role, join date, pay-slip information. Also show how much amount is taken by each departments. When admin, click on pay-slip button this will display the pay slip id, date, employee information, deductions and addition in the salary of particular employee.
 *	Admin profile: here admin can view and update its profile.
 *	Logout.
 
