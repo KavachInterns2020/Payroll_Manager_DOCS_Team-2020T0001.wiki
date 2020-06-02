@@ -2,21 +2,21 @@ This is page describes the functionality of each Roles in The Payroll Management
 
 ### **Functionality by Admin Users:**
 
-*** Login for Admin**
-*** Forget Password For Admin**
-*** Edit Profile for Admin**
-*** Change Password For Admin **
-*** Logout Functionality**
-*** Dashboard For Admin User**
+* **Login for Admin**
+* **Forget Password For Admin**
+* **Edit Profile for Admin**
+* **Change Password For Admin **
+* **Logout Functionality**
+* **Dashboard For Admin User**
 
-*** Manages Department:** 
+* **Manages Department:** 
 
 *   Adding New Department
 *   Edit The Existing Department
 *   View Details of Department
 *   Listing of all Department
 
-*** Manages Designations:**
+* **Manages Designations:**
 
 *  Adding New Designations
 *  Edit The Existing Designations
@@ -25,7 +25,7 @@ This is page describes the functionality of each Roles in The Payroll Management
 
 
 
-*** Manages Employee:**
+* **Manages Employee:**
 
 *  Adding New Employee
 *  Edit The Existing Employee
@@ -33,14 +33,14 @@ This is page describes the functionality of each Roles in The Payroll Management
 *  Listing of all Employee
 
 
-*** Manages Salary:**
+* **Manages Salary:**
 
 *  Adding New Salary
 *  Edit The Existing Salary
 *  View Details of Salary
 *  Listing of all Salary
 
-*** Manages Salary Slip:**
+* **Manages Salary Slip:**
  
 *  Adding New Salary Slip 
 *  Edit The Existing Salary Slip 
