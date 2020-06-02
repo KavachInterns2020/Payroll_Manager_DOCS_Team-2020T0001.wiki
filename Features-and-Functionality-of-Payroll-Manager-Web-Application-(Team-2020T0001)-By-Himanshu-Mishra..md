@@ -23,7 +23,7 @@ Payroll Manager is the web application where all the records/information related
 *	Holidays- There is the list of holidays of the current year.
 *	Events/ Calendar- There is the calendar of the month and which contains information about event of the particular day.
 *	Employees-
-	All Employees: There is the list of all employees and their information, search option, add employee option, delete employee option and edit details of employee. This will show number of total employees, new employees, male and female employees.
+> 	All Employees: There is the list of all employees and their information, search option, add employee option, delete employee option and edit details of employee. This will show number of total employees, new employees, male and female employees.
 	Leave Requests: There is the list of all employees who raised request for leave and there is an option to approve or cancel.
 	Department: There is the list of departments of the company/organization and related information (such as number of employees at particular department and head of the department). Options to add, remove, search and update department.
 	Designations: There is the list of all the designations of the employees with their particular department and related information (such as number of employees at particular designation). Options to add, remove, search and update department.
