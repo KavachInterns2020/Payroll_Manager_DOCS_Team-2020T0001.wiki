@@ -50,9 +50,9 @@ This is page describes the functionality of each Roles in The Payroll Management
 
 ### **Functionality By Employee Users:**
 
-    *  **Employee Registration** : Any Employee can register on website using the registration module.
-    *  **Employee Login** : This is an login Form, from where Employee can Login into the system.
-    *  **Employee My Salary**: This is the Employee My salary form, from where employee can see their salary.
-    *  **Employee My Salary Slip**: This is the Employee My Salary Form.
-    *  **Change Password** : This is the Change Password Module from where employee can change his account password.
+    * **Employee Registration** : Any Employee can register on website using the registration module.
+    * **Employee Login** : This is an login Form, from where Employee can Login into the system.
+    * **Employee My Salary**: This is the Employee My salary form, from where employee can see their salary.
+    * **Employee My Salary Slip**: This is the Employee My Salary Form.
+    * **Change Password** : This is the Change Password Module from where employee can change his account password.
 
