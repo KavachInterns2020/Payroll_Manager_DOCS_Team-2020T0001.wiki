@@ -13,16 +13,16 @@ Payroll Manager is the web application where all the records/information related
 2.	**Admin**: Admin is the user that manage all the records of the employees. It can add, remove and also update details of the employees.
 
 ## Functions of Admin:
-*	Login.
-*	Dashboard-
+*	**Login.**
+*	**Dashboard**-
 * *	Employment Growth Statistics: It is a line chart which shows the number of employees in each year/month of each department.
 * *	Salary Statistics by Unit: It is a chart which shows the salary of each department on the basis of months.
 * *	Employee Structure: It is a chart which shows the ratio of the number of male and female employees in the company/organization.
 * *	Employees Status: It is a chart that shows the number of active, inactive, new and old employees of the particular day.
 * *	Employee Satisfaction: It is a chart which shows the overall rating of employees of previous and current month.
-*	Holidays- There is the list of holidays of the current year.
-*	Events/ Calendar- There is the calendar of the month and which contains information about event of the particular day.
-*	Employees-
+*	**Holidays**- There is the list of holidays of the current year.
+*	**Events/ Calendar**- There is the calendar of the month and which contains information about event of the particular day.
+*	**Employees**-
 * *	All Employees: There is the list of all employees and their information, search option, add employee option, delete employee option and edit details of employee. This will show number of total employees, new employees, male and female employees.
 * *	Leave Requests: There is the list of all employees who raised request for leave and there is an option to approve or cancel.
 * *	Department: There is the list of departments of the company/organization and related information (such as number of employees at particular department and head of the department). Options to add, remove, search and update department.
@@ -32,15 +32,15 @@ Payroll Manager is the web application where all the records/information related
 * *	Overtime: Here, is the list of all employees who did overtime with their number of hours of overtime. Also show number of total employees who did overtime, pending requests for overtime, rejected requests for overtime, number of overtime hours of this month, approve and cancel request of overtime on daily basis for the next day.
 * *	Contact: Here, is the contact information of the employees.
 * *	Payroll: here is the list of all employees with their employee id, email address, Gross salary, Net salary, salary status, role, join date, pay-slip information. Also show how much amount is taken by each departments. When admin, click on pay-slip button this will display the pay slip id, date, employee information, deductions and addition in the salary of particular employee.
-*	Admin profile: here admin can view and update its profile.
-*	Logout.
+*	**Admin profile**: here admin can view and update its profile.
+*	**Logout**.
 
 ## Functions of Employees:
 *	Login
-*	Home: Here, is the information about employee, salary of the month and salary status of the current month.
-*	Pay slip: Can view pay slips of selective month. By default, show pay slip of current month.
-*	Leaves: It will show number of leaves taken by employee, remaining leaves and option to apply for leave.
-*	Overtime: It will show number of overtime done by employee, total overtime hours, remaining overtimes & and option to apply for overtime.
-*	Feedback and rating.
-*	Logout.
+*	**Home**: Here, is the information about employee, salary of the month and salary status of the current month.
+*	**Pay slip**: Can view pay slips of selective month. By default, show pay slip of current month.
+*	**Leaves**: It will show number of leaves taken by employee, remaining leaves and option to apply for leave.
+*	**Overtime**: It will show number of overtime done by employee, total overtime hours, remaining overtimes & and option to apply for overtime.
+*	**Feedback and rating**.
+*	**Logout**.
 
