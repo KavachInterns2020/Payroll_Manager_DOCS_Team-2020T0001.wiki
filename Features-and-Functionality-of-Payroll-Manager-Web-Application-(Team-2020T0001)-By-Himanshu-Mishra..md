@@ -20,10 +20,8 @@ Payroll Manager is the web application where all the records/information related
 	Employee Structure: It is a chart which shows the ratio of the number of male and female employees in the company/organization.
 	Employees Status: It is a chart that shows the number of active, inactive, new and old employees of the particular day.
 	Employee Satisfaction: It is a chart which shows the overall rating of employees of previous and current month.
-*	Holidays-
-	There is the list of holidays of the current year.
-*	Events/ Calendar-
-	There is the calendar of the month and which contains information about event of the particular day.
+*	Holidays- There is the list of holidays of the current year.
+*	Events/ Calendar- There is the calendar of the month and which contains information about event of the particular day.
 *	Employees-
 	All Employees: There is the list of all employees and their information, search option, add employee option, delete employee option and edit details of employee. This will show number of total employees, new employees, male and female employees.
 	Leave Requests: There is the list of all employees who raised request for leave and there is an option to approve or cancel.
