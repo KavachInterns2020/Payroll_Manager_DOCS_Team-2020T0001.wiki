@@ -19,8 +19,8 @@
 
 ## Functions of Admin:
 ### Modules and Their Description
-### Designation Module
-**1. Features-**
+
+**1. Designation Module-**
 
 •	Admin can manage the Designation
 
