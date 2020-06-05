@@ -22,60 +22,85 @@
 ### Designation Module
 **1. Features-**
 •	Admin can manage the Designation
+
 •	Admin can edit/Delete Designation.
+
 •	Admin can see list of Designation.
+
 •	Employee can see his Designation.
 ________________________________________
 **Department Module**
 Features-
 •	Admin can add Department.
+
 •	Admin can see list of Department Details.
+
 •	Only Admin can Edit/Delete/Update records of the Department.
+
 •	All Department form should be validated.
 ________________________________________
 **2. Employee Module**
 
 •	Admin can add new employee records.
+
 •	Admin can see list of employee Details.
+
 •	Admin can Edit/Delete/Update records of the Employee.
+
 •	Employee can update his records.
+
 •	All Employee form should be validated.
 ________________________________________
 **3. Salary Module**
 •	Admin can manage Salary.
+
 •	Admin can Edit/Delete the Salary.
+
 •	Admin can see list of all salary.
+
 •	Employee can see his salary.
 ________________________________________
 **4. Salary Slip Module**
 Features-
+
 •	Admin can add new salary slip.
+
 •	Admin can see list of salary slip Details.
+
 •	Only Admin can Edit/Update/Delete Record of salary slip Details.
 ________________________________________
 **5. Holidays Module**
 Features-
+
 •	Admin can add, view, delete and update holiday information.
+
 •	Employee can view holidays.
 ________________________________________
 **6. Events/Calendar Module**
 Features-
 •	Admin can add, view, delete and update events.
+
 •	Employee can view events.
 ________________________________________
 **7. Employee Review Module**
 Features-
+
 •	Admin can view review and feedback for the company given by employees for employee satisfaction.
+
 •	Employee can give review.
 ________________________________________
 **8. Leave Module**
 Features-
+
 •	Admin can view leave request and can accept/reject.
+
 •	Employee can raise leave request.
 ________________________________________
 **9. Attendance Module**
 Features-
+
 •	Admin can view attendance record of the employee.
+
 •	Employee can submit their attendance on daily basis
 ________________________________________
 **10. Time Sheet Module**
@@ -84,7 +109,9 @@ Features-
 ________________________________________
 **11. Overtime Module**
 Features-
+
 •	Admin can view overtime request and can accept/reject.
+
 •	Employee can raise overtime request.
 
 
