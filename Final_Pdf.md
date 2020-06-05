@@ -56,5 +56,18 @@
 
 **18. Logout:**
 
+## Functions of Employees:
+**1. Login**
 
+**2. Home:** > Here, is the information about an employee, salary of the month, and salary status of the current month.
+
+**3. Payslip:** > Can view payslips of the selective month. By default, show the pay slip of the current month.
+
+**4. Leaves:** > It will show the number of leaves taken by employees, remaining leaves, and the option to apply for leave.
+
+**5. Overtime:** > It will show number of overtime done by employees, total overtime hours, remaining overtime & and the option to apply for overtime.
+
+**6. Feedback and rating.**
+
+**7. Logout.**
 
