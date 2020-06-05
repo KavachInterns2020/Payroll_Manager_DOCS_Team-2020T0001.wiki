@@ -18,43 +18,75 @@
 2. **Admin**: Admin is the user that manages all the records of the employees. It can add, remove, and also update details of the employees.
 
 ## Functions of Admin:
-### *  Login
-### *  Dashboard
-**1. Employment Growth Statistics**: It is a line chart that shows the number of employees in each year/month of each department.
+### Modules and Their Description
+### Designation Module
+**1. Features-**
+•	Admin can manage the Designation
+•	Admin can edit/Delete Designation.
+•	Admin can see list of Designation.
+•	Employee can see his Designation.
+________________________________________
+**Department Module**
+Features-
+•	Admin can add Department.
+•	Admin can see list of Department Details.
+•	Only Admin can Edit/Delete/Update records of the Department.
+•	All Department form should be validated.
+________________________________________
+**2. Employee Module**
 
-**2. Salary Statistics by Unit:** It is a chart that shows the salary of each department on the basis of months.
+•	Admin can add new employee records.
+•	Admin can see list of employee Details.
+•	Admin can Edit/Delete/Update records of the Employee.
+•	Employee can update his records.
+•	All Employee form should be validated.
+________________________________________
+**3. Salary Module**
+•	Admin can manage Salary.
+•	Admin can Edit/Delete the Salary.
+•	Admin can see list of all salary.
+•	Employee can see his salary.
+________________________________________
+**4. Salary Slip Module**
+Features-
+•	Admin can add new salary slip.
+•	Admin can see list of salary slip Details.
+•	Only Admin can Edit/Update/Delete Record of salary slip Details.
+________________________________________
+**5. Holidays Module**
+Features-
+•	Admin can add, view, delete and update holiday information.
+•	Employee can view holidays.
+________________________________________
+**6. Events/Calendar Module**
+Features-
+•	Admin can add, view, delete and update events.
+•	Employee can view events.
+________________________________________
+**7. Employee Review Module**
+Features-
+•	Admin can view review and feedback for the company given by employees for employee satisfaction.
+•	Employee can give review.
+________________________________________
+**8. Leave Module**
+Features-
+•	Admin can view leave request and can accept/reject.
+•	Employee can raise leave request.
+________________________________________
+**9. Attendance Module**
+Features-
+•	Admin can view attendance record of the employee.
+•	Employee can submit their attendance on daily basis
+________________________________________
+**10. Time Sheet Module**
+Features-
+•	Admin can view defined job timing of the employee and attended job timing of the particular employee.
+________________________________________
+**11. Overtime Module**
+Features-
+•	Admin can view overtime request and can accept/reject.
+•	Employee can raise overtime request.
 
-**3. Employee Structure:** It is a chart that shows the ratio of the number of male and female employees in the company/organization.
-
-**4. Employees Status:** It is a chart that shows the number of active, inactive, new and old employees of the particular day.
-
-**5. Employee Satisfaction:** It is a chart which shows the overall rating of employees of previous and current month.
-
-**6. Holidays-** There is a list of holidays of the current year.
-
-**7. Events/ Calendar-** There is the calendar of the month and which contains information about the event of the particular day.
-
-**8. All Employees:** There is a list of all employees and their information, search option, add employee option, delete employee option, and edit details of the employee. This will show the number of total employees, new employees, male and female employees.
-
-**9. Leave Requests**: There is the list of all employees who raised a request for leave and there is an option to approve or cancel.
-
-**10. Department:** There is the list of departments of the company/organization and related information (such as the number of employees at particular department and head of the department). Options to add, remove, search, and update department.
-
-**11. Designations:** There is a list of all the designations of the employees with their particular department and related information (such as the number of employees at particular designation). Options to add, remove, search, and update department.
-
-**12. Attendance:** Attendance of each employee for each day will be shown there. Here, admin can search employees, select month, and year. We can also plot a line charts on the basis of attendance of the department.
-
-**13. Time Sheet:** Here, we will show daily punch-in and punch-out time of the employees. It shows the punctuality of the particular employee.
-
-**14. Overtime:** Here, is the list of all employees who did overtime with their number of hours of overtime. Also show number of total employees who did overtime, pending requests for overtime, rejected requests for overtime, number of overtime hours of this month, approve and cancel request of overtime on daily basis for the next day.
-
-**15. Contact:** Here, is the contact information of the employees.
-
-**16. Payroll:** here is the list of all employees with their employee id, email address, Gross Salary, Net salary, salary status, role, join date, pay-slip information. Also, show how much amount is taken by each department. When admin, click on the pay-slip button this will display the payslip id, date, employee information, deductions, and addition in the salary of a particular employee.
-
-**17. Admin profile:** here admin can view and update its profile.
-
-**18. Logout:**
 
 ## Functions of Employees:
 **1. Login**
