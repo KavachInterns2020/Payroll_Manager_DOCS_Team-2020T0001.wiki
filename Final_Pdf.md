@@ -4,7 +4,7 @@
 * It can also manages employee information efficiently, define the emoluments, deduction, leave, tax, etc, generate payslip, generate and manage payroll processes according to salary structure if employee, etc.
 * It keeps track of employee attendance and generates monthly salary.
 
-# Features of Payroll Manager:
+## Features of Payroll Manager:
 1. It will store information about employees of a particular organization.
 2. It keeps track of employee attendance. 
 3. It will generate monthly salary and salary payslip of the employee on the basis of their leaves, taxes, installment, etc.
