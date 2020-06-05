@@ -21,6 +21,7 @@
 ### Modules and Their Description
 ### Designation Module
 **1. Features-**
+
 •	Admin can manage the Designation
 
 •	Admin can edit/Delete Designation.
@@ -31,6 +32,7 @@
 ________________________________________
 **Department Module**
 Features-
+
 •	Admin can add Department.
 
 •	Admin can see list of Department Details.
@@ -52,6 +54,7 @@ ________________________________________
 •	All Employee form should be validated.
 ________________________________________
 **3. Salary Module**
+
 •	Admin can manage Salary.
 
 •	Admin can Edit/Delete the Salary.
@@ -78,6 +81,7 @@ Features-
 ________________________________________
 **6. Events/Calendar Module**
 Features-
+
 •	Admin can add, view, delete and update events.
 
 •	Employee can view events.
@@ -105,6 +109,7 @@ Features-
 ________________________________________
 **10. Time Sheet Module**
 Features-
+
 •	Admin can view defined job timing of the employee and attended job timing of the particular employee.
 ________________________________________
 **11. Overtime Module**
