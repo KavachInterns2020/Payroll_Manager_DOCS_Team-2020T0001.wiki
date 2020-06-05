@@ -27,6 +27,7 @@
 **3. Employee Structure:** It is a chart that shows the ratio of the number of male and female employees in the company/organization.
 
 **4. Employees Status:** It is a chart that shows the number of active, inactive, new and old employees of the particular day.
+
 **5. Employee Satisfaction:** It is a chart which shows the overall rating of employees of previous and current month.
 
 **6. Holidays-** There is a list of holidays of the current year.
