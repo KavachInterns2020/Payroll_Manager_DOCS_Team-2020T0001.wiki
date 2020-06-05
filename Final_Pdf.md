@@ -74,3 +74,7 @@
 ## MODULE WISE DESCRIPTION OF THE SYSTEM
 * [ADMIN](https://github.com/KavachNetworks/Payroll_Manager_DOCS_Team-2020T0001/wiki/Functionality-of-Roles-in-Payroll-Management-System-Sulabh)
 * [BASIC](https://github.com/KavachNetworks/Payroll_Manager_DOCS_Team-2020T0001/wiki/Features-of-Payroll-Management--Sulabh)
+
+## REFERENCES AND SIMILAR OPEN SOURCE PROJECTS
+* [GREYHTR](https://www.greythr.com/payroll-software)
+* [GAUZY](http://demo.gauzy.co:4250/)
