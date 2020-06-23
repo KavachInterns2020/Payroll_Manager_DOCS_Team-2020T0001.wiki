@@ -144,10 +144,16 @@ Features-
 * [GAUZY](http://demo.gauzy.co:4250/)
 
 ## Er, Sequence , Activity and WireFrame of the project
-**1.[Activity Diagram MDJ File](https://github.com/KavachNetworks/Payroll_Manager_DOCS_Team-2020T0001/blob/master/ActivityDiagram.mdj)
-**2.[Activity Diagram JPG File](https://github.com/KavachNetworks/Payroll_Manager_DOCS_Team-2020T0001/blob/master/ActivityDiagram1.jpg)
-**3.[ER DIAGRAM MDJ FILE](https://github.com/KavachNetworks/Payroll_Manager_DOCS_Team-2020T0001/blob/master/ER-Diagram.mdj)
-**4.[ER DIAGRAM JPG FILE](https://github.com/KavachNetworks/Payroll_Manager_DOCS_Team-2020T0001/blob/master/ERDDiagram1.jpg)
-**5.[Sequence Diagram MDJ file](https://github.com/KavachNetworks/Payroll_Manager_DOCS_Team-2020T0001/blob/master/SequenceDiagram_PayrollmanagementSystem.mdj)
-**6.[Use case Diagram JPG File](https://github.com/KavachNetworks/Payroll_Manager_DOCS_Team-2020T0001/blob/master/UseCaseDiagram1.jpg)
-**7.[Wireframe Diagrams](https://github.com/KavachNetworks/Payroll_Manager_DOCS_Team-2020T0001/tree/master/pencil_wireframe)
+1.[Activity Diagram MDJ File](https://github.com/KavachNetworks/Payroll_Manager_DOCS_Team-2020T0001/blob/master/ActivityDiagram.mdj)
+
+2.[Activity Diagram JPG File](https://github.com/KavachNetworks/Payroll_Manager_DOCS_Team-2020T0001/blob/master/ActivityDiagram1.jpg)
+
+3.[ER DIAGRAM MDJ FILE](https://github.com/KavachNetworks/Payroll_Manager_DOCS_Team-2020T0001/blob/master/ER-Diagram.mdj)
+
+4.[ER DIAGRAM JPG FILE](https://github.com/KavachNetworks/Payroll_Manager_DOCS_Team-2020T0001/blob/master/ERDDiagram1.jpg)
+
+5.[Sequence Diagram MDJ file](https://github.com/KavachNetworks/Payroll_Manager_DOCS_Team-2020T0001/blob/master/SequenceDiagram_PayrollmanagementSystem.mdj)
+
+6.[Use case Diagram JPG File](https://github.com/KavachNetworks/Payroll_Manager_DOCS_Team-2020T0001/blob/master/UseCaseDiagram1.jpg)
+
+7.[Wireframe Diagrams](https://github.com/KavachNetworks/Payroll_Manager_DOCS_Team-2020T0001/tree/master/pencil_wireframe)
