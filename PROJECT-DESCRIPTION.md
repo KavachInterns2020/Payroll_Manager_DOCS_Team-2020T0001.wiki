@@ -142,3 +142,12 @@ Features-
 ## REFERENCES AND SIMILAR OPEN SOURCE PROJECTS
 * [GREYHTR](https://www.greythr.com/payroll-software)
 * [GAUZY](http://demo.gauzy.co:4250/)
+
+## Er, Sequence , Activity and WireFrame of the project
+[Activity Diagram MDJ File](https://github.com/KavachNetworks/Payroll_Manager_DOCS_Team-2020T0001/blob/master/ActivityDiagram.mdj)
+[Activity Diagram JPG File](https://github.com/KavachNetworks/Payroll_Manager_DOCS_Team-2020T0001/blob/master/ActivityDiagram1.jpg)
+[ER DIAGRAM MDJ FILE](https://github.com/KavachNetworks/Payroll_Manager_DOCS_Team-2020T0001/blob/master/ER-Diagram.mdj)
+[ER DIAGRAM JPG FILE](https://github.com/KavachNetworks/Payroll_Manager_DOCS_Team-2020T0001/blob/master/ERDDiagram1.jpg)
+[Sequence Diagram MDJ file](https://github.com/KavachNetworks/Payroll_Manager_DOCS_Team-2020T0001/blob/master/SequenceDiagram_PayrollmanagementSystem.mdj)
+[Use case Diagram JPG File](https://github.com/KavachNetworks/Payroll_Manager_DOCS_Team-2020T0001/blob/master/UseCaseDiagram1.jpg)
+[Wireframe Diagrams](https://github.com/KavachNetworks/Payroll_Manager_DOCS_Team-2020T0001/tree/master/pencil_wireframe)
