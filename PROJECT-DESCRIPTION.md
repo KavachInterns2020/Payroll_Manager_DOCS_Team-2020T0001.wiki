@@ -157,3 +157,5 @@ Features-
 6.[Use case Diagram JPG File](https://github.com/KavachNetworks/Payroll_Manager_DOCS_Team-2020T0001/blob/master/UseCaseDiagram1.jpg)
 
 7.[Wireframe Diagrams](https://github.com/KavachNetworks/Payroll_Manager_DOCS_Team-2020T0001/tree/master/pencil_wireframe)
+
+8.[use case diagram MDJ File](https://github.com/KavachNetworks/Payroll_Manager_DOCS_Team-2020T0001/blob/master/UseCasePayrollManagement.mdj)
